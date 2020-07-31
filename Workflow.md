@@ -4,23 +4,23 @@
 
 The first time, you need to clone the repository on your local machine
 ```
-git clone git@hpcgitlab.inl.gov:epinas/CashFlow.git
+git clone https://github.com/idaholab/TEAL.git
 ```
 or if you already have a clone, you just need to update it
 
 ```
-cd CashFlow
+cd TEAL
 git pull
 ```
 
 ## Create a new development branch
-First, a ticket needs to be created in gitlab under "Issues" describing the development. For this,
+First, a ticket needs to be created in GITHUB under "Issues" describing the development. For this,
 click on "Issues" on the left and then "+ New Issue" on the top right.
 
 After  that, a new branch of the repository from "devel" can be created:
 
 ```
-cd CashFlow
+cd TEAL
 git checkout devel
 git checkout -b username/branch_name
 ```
@@ -28,7 +28,7 @@ git checkout -b username/branch_name
 ## Download an existing development branch
 
 ```
-cd CashFlow
+cd TEAL
 git fetch
 git checkout username/branch_name
 ```
@@ -66,13 +66,13 @@ git push
 can be used.
 
 ## Merging
-Go to https://hpcgitlab.inl.gov/epinas/CashFlow/merge_requests
-and click on "New Merge Request".  Then select the branch you pushed, and add a description, and "Submit merge request".
+Go to https://github.com/idaholab/TEAL/pulls
+and click on "New Pull Request".  Then select the branch you pushed, and add a description, and "Submit pull request".
 
 Then, a peer reviewer that you designate can look at it and merge it.
 
 ### Merging REMARKS
-The "Merge Request" should represent a complete task but as small as possible. This improves the quality of the review process.
+The "Pull Request" should represent a complete task but as small as possible. This improves the quality of the review process.
 
 ### Input file changes
 For input file changes, two things need to be done:
@@ -81,7 +81,7 @@ For input file changes, two things need to be done:
 2. Email the mailing list about the change.
 
 ### Developing Regression Tests
-Regression tests for the python RAVEN framework and plugins are found in `CashFlow/tests`. In order to add a new test, the following node must be included in the test file within the `<Simulation>` block:
+Regression tests for the python RAVEN framework and plugins are found in `TEAL/tests`. In order to add a new test, the following node must be included in the test file within the `<Simulation>` block:
 ```xml
 <Simulation>
   ...
@@ -90,7 +90,7 @@ Regression tests for the python RAVEN framework and plugins are found in `CashFl
     <author>AuthorGitLabTag</author>
     <created>YYYY-MM-DD</created>
     <description>
-        Paragraph describing workflows, modules, classes, entities, et cetera, how they are tested, and any other notes
+        Paragraph describing workflows, modules, classes, entities, etcetera, how they are tested, and any other notes
     </description>
     <requirements>RequirementsLabel</requirements>
     <analytic>paragraph description of analytic test</analytic>
@@ -103,8 +103,8 @@ Regression tests for the python RAVEN framework and plugins are found in `CashFl
 </Simulation>
 ```
 The `<requirements>` and `<analytic>` nodes are optional, for those tests who satisfy an NQA design requirement and/or have an analytic solution documented in the analytic tests document. Other notes on block contents:
- - name: this is the test framework path, as well as the name/label assigned in the `tests` file block.  This is the path and name that show up when running the tests using the MOOSE testing harness (`run_tests`).
- - author: this is the GitLab tag of the author who constructed this test originally.
+ - name: this is the test framework path, as well as the name/label assigned in the `tests` file block.  This is the path and name that show up when running the tests using RAVEN ROOK regression test system (`run_tests`).
+ - author: this is the GITHUB tag of the author who constructed this test originally.
  - created: this is the date on which the test was originally created, in year-month-day YYYY-MM-DD XSD date format.
  - description: general notes about what workflows or other methods are tested.
  - requirements: (optional) lists the NQA requirement that this test satisfies.
