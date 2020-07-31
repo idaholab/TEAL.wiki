@@ -32,6 +32,6 @@ Summaries of the most important guidelines can be found in the following links:
 
 [Development Checklists](development-checklists)
 
-[Regression Test Framework] (https://github.com/idaholab/TEAL/wiki/simpletest)
+[Regression Test Framework](simpletest)
 
-[PYTHON code standards](Python Code Standards)
+[PYTHON code standards](Python-Code-Standards)
