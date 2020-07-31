@@ -1,6 +1,6 @@
 # TEAL
 <p align="center">
-  <img width="460" height="300" src="images/teal_logo_with_name.png">
+  <img src="images/teal_logo_with_name.png">
 </p>
                             
 Welcome to the wiki page of TEAL. TEAL is a plugin for the [RAVEN](https://github.com/idaholab/raven) code. 
