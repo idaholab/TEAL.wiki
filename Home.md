@@ -1,5 +1,7 @@
 # TEAL
-[[images/teal_logo_with_name.png]]
+                              
+      [[images/teal_logo_with_name.png]]
+
 
 Welcome to the wiki page of TEAL. TEAL is a plugin for the [RAVEN](https://github.com/idaholab/raven) code. 
 
@@ -37,3 +39,5 @@ Summaries of the most important guidelines can be found in the following links:
 [Regression Test Framework](simpletest)
 
 [PYTHON code standards](Python-Code-Standards)
+
+***
