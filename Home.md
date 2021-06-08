@@ -15,6 +15,11 @@ If you want to compile the TEAL manual as a stand alone PDF, run
 cd ~/raven/plugins/TEAL/doc
 make
 ```
+To compile the manual on a Windows computer, run
+```
+cd ~/raven/plugins/TEAL/doc
+bash.exe make_docs.bat
+```
 
 # Development
 To help develop TEAL, one first needs to download and install the RAVEN code. RAVEN can be downloaded from Github. Installation instruction instructions are also available.
